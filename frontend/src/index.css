@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* FinTech Design System - Trust, Growth, Prosperity */
+    --background: 220 20% 98%;
+    --foreground: 220 15% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+
+    /* Primary: Deep Blue - Trust & Stability */
+    --primary: 217 91% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 38%;
+
+    /* Secondary: Teal - Growth & Money */
+    --secondary: 173 80% 40%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 173 80% 35%;
+
+    /* Accent: Vibrant Cyan - Action & Success */
+    --accent: 191 85% 50%;
+    --accent-foreground: 220 15% 15%;
+
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 10% 45%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 217 91% 45%;
+
+    --radius: 0.75rem;
+
+    /* Success colors */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    /* Warning colors */
+    --warning: 38 92% 50%;
+    --warning-foreground: 220 15% 15%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217, 91%, 45%) 0%, hsl(173, 80%, 40%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(217, 91%, 50%) 0%, hsl(191, 85%, 55%) 50%, hsl(173, 80%, 45%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0, 0%, 100%) 0%, hsl(220, 20%, 99%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 8px hsl(220 15% 15% / 0.05);
+    --shadow-md: 0 4px 16px hsl(220 15% 15% / 0.08);
+    --shadow-lg: 0 8px 24px hsl(220 15% 15% / 0.12);
+    --shadow-primary: 0 8px 24px hsl(217 91% 45% / 0.25);
+    
+    /* Transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 220 25% 8%;
+    --foreground: 220 15% 95%;
+
+    --card: 220 25% 10%;
+    --card-foreground: 220 15% 95%;
+
+    --popover: 220 25% 10%;
+    --popover-foreground: 220 15% 95%;
+
+    --primary: 217 91% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 48%;
+
+    --secondary: 173 80% 45%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-hover: 173 80% 38%;
+
+    --accent: 191 85% 55%;
+    --accent-foreground: 220 15% 15%;
+
+    --muted: 220 20% 15%;
+    --muted-foreground: 220 15% 65%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 217 91% 55%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 90% 55%;
+    --warning-foreground: 220 15% 15%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(217, 91%, 55%) 0%, hsl(173, 80%, 45%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(217, 91%, 60%) 0%, hsl(191, 85%, 60%) 50%, hsl(173, 80%, 50%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(220, 25%, 10%) 0%, hsl(220, 25%, 12%) 100%);
+    
+    --shadow-sm: 0 2px 8px hsl(0 0% 0% / 0.3);
+    --shadow-md: 0 4px 16px hsl(0 0% 0% / 0.4);
+    --shadow-lg: 0 8px 24px hsl(0 0% 0% / 0.5);
+    --shadow-primary: 0 8px 24px hsl(217 91% 55% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
